@@ -1,0 +1,85 @@
+.table-wrapper {
+  overflow: hidden;
+
+  .table-container {
+    overflow-x: auto;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+
+    thead {
+      background-color: var(--color-bg);
+      border-bottom: 1px solid var(--color-border);
+    }
+
+    th {
+      padding: 1rem;
+      text-align: left;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--color-text-secondary);
+    }
+
+    td {
+      padding: 1rem;
+      border-bottom: 1px solid var(--color-border);
+      font-size: 0.95rem;
+    }
+
+    tbody tr:hover {
+      background-color: rgba(59, 130, 246, 0.05);
+    }
+
+    .code-cell {
+      font-weight: 600;
+
+      code {
+        background-color: var(--color-bg);
+        padding: 0.25rem 0.5rem;
+        border-radius: 0.25rem;
+        font-family: 'Monaco', 'Courier New', monospace;
+        font-size: 0.9rem;
+      }
+    }
+
+    .url-cell {
+      max-width: 300px;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+      color: var(--color-text-secondary);
+
+      @media (max-width: 768px) {
+        max-width: 150px;
+      }
+    }
+
+    .clicks-cell {
+      font-weight: 600;
+      color: var(--color-accent);
+    }
+
+    .date-cell {
+      color: var(--color-text-secondary);
+      font-size: 0.9rem;
+    }
+
+    .actions-cell {
+      display: flex;
+      gap: 0.5rem;
+      flex-wrap: wrap;
+
+      .btn {
+        margin: 0;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    .table-container {
+      border-radius: var(--radius);
+    }
+  }
+}
